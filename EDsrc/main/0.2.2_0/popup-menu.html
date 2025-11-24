@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Popup Menu — Speech Translator</title>
+    <style type="text/css">
+      /* v-switch fix */
+      .v-switch__thumb {
+        color: rgb(var(--v-theme-surface-variant)) !important;
+      }
+      .v-switch__track:not(.v-selection-control--dirty .v-switch__track) {
+        background-color: rgb(var(--v-theme-surface-variant)) !important;
+      }
+      .v-application > .v-application__wrap {
+        min-height: -moz-fit-content;
+        min-height: fit-content;
+      }
+
+      /* v-tab vertical version fix */
+      .right-tab-menu .v-tab__slider {
+        left: unset;
+        right: 0;
+      }
+      .right-tab-menu .v-tab.v-tab {
+        min-width: -moz-fit-content !important;
+        min-width: fit-content !important;
+        justify-content: center !important;
+      }
+
+      /* v-color-picker fix */
+      .v-color-picker__controls .v-color-picker-preview {
+        margin-bottom: 0 !important;
+      }
+
+      /* v-autocomplete fix */
+      .v-overlay__content.v-autocomplete__content {
+        max-height: 200px !important;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/popupMenu-7c1ce14a.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/theme-2a09837f.js">
+    <link rel="modulepreload" crossorigin href="/assets/VWindowItem-7e57ea1c.js">
+    <link rel="stylesheet" href="/assets/theme-22bf18e9.css">
+    <link rel="stylesheet" href="/assets/VWindowItem-1774aecf.css">
+  </head>
+  <body class="text-body-1">
+    <div id="popup-menu">
+    </div>
+    
+  </body>
+</html>

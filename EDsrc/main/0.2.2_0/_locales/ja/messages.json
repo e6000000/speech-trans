@@ -1,0 +1,8 @@
+{
+   "extDescription": {
+      "message": "リアルタイムでビデオ、オーディオ、ライブストリームを翻訳します。"
+   },
+   "extName": {
+      "message": "Speech Translator"
+   }
+}

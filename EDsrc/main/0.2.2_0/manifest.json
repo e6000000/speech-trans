@@ -1,0 +1,50 @@
+{
+   "action": {
+      "default_popup": "popup-menu.html",
+      "default_title": "Extension Menu"
+   },
+   "author": {
+      "email": "contact@kappaflow.dev"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "commands": {
+      "listen": {
+         "description": "Start/Stop Listening",
+         "suggested_key": {
+            "default": "Alt+Shift+1"
+         }
+      }
+   },
+   "content_security_policy": {
+      "extension_pages": "default-src 'self'; connect-src https://script.google.com/macros/s/ https://script.googleusercontent.com/macros/echo https://translate.googleapis.com/translate_a/single https://*.kappaflow.dev/; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src data:"
+   },
+   "default_locale": "en",
+   "description": "__MSG_extDescription__",
+   "host_permissions": [ "https://script.google.com/macros/s/*", "https://script.googleusercontent.com/macros/*", "https://translate.googleapis.com/translate_a/*", "https://*.kappaflow.dev/*" ],
+   "icons": {
+      "128": "icon-128.png",
+      "16": "icon-16.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAgezXi6DhSzPL1CYk7nZciBrcrEjy46AHu9LYiIVYShCI2l2qRsLb2hMnLeZcAtmX0We9Dt+QbiH+RQa87FjpBfeoWbYg+FckPQaWxm8+mVuuj06Fj8fM7FkUPruylXShVEDHwbAK6hyRRSwf008qkmxtDM+uyS8QNrgDjLHvLT4hSJgn37mM/VEDfGY/BWaY1zbrtKk1P44yhhviQ6OFDNLi6MQuNPRQP5BdObkdq2JAPWxMsULBajvY1GYAaoVxDdP8+lgXzbvdzdGi6Syw6d85QBIXAn9oQUZUmeQm8pcCttqKv/LtHQ2Wy7lcjz02BcAcI/LFphRGlE2eEpOPqQIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "114",
+   "name": "__MSG_extName__",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "notifications", "storage", "activeTab", "scripting", "system.display", "contextMenus", "sidePanel" ],
+   "side_panel": {
+      "default_path": "popup.html"
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.2.2",
+   "web_accessible_resources": [ {
+      "extension_ids": [ "*" ],
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "popup.html", "options.html" ]
+   } ]
+}

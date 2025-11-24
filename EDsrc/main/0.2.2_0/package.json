@@ -1,0 +1,32 @@
+{
+  "name": "speech-translator",
+  "version": "0.2.2",
+  "devDependencies": {
+    "@types/chrome": "^0.0.243",
+    "create-vite": "^4.4.1"
+  },
+  "scripts": {
+    "preinitproject": "npm install && npm update",
+    "initproject": "npm install --prefix frontend && npm update --prefix frontend",
+    "postinitproject": "cd frontend && npm run build && npm run preview",
+    "pack": "npm pack --pack-destination tmp",
+    "pack-win": ".\\scripts\\build-package-win.bat",
+    "make-release-win": "npm run build-release --prefix frontend && npm run pack-win"
+  },
+  "files": [
+    "src",
+    "assets",
+    "_locales",
+    "img",
+    "background.js",
+    "insert_js",
+    "insert_css",
+    "icon-16.png",
+    "icon-128.png",
+    "manifest.json",
+    "options.html",
+    "popup-menu.html",
+    "popup.html"
+  ],
+  "private": true
+}
